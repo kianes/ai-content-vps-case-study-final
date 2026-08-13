@@ -234,10 +234,11 @@ This repository is a case study of a workflow, not a claim that an LLM can repla
 
 ⸻
 
-Repository structure
+ Repository structure
 
 .
 ├── README.md
+├── editorial-notes.md
 ├── article/
 │   └── final-article.md
 ├── prompts/

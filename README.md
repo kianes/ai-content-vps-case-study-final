@@ -56,6 +56,46 @@ The final article was reviewed for accuracy, clarity, audience fit, structure, a
 
 ⸻
 
+## Key editorial decisions
+
+The most important part of this case study was not generating the first draft. It was deciding what should be changed before publication.
+
+During review, I focused on five recurring problems in AI-generated technical content:
+
+1. **Absolute claims**  
+   Replaced statements such as “always faster” or “completely secure” with technically qualified wording.
+
+2. **Virtual vs. physical resources**  
+   Made sure concepts such as vCPU were not presented as direct equivalents of dedicated physical CPU cores.
+
+3. **Provider-dependent behavior**  
+   Avoided turning characteristics of one hosting architecture or provider into universal VPS claims.
+
+4. **Security overclaiming**  
+   Distinguished virtualization-based isolation from actual application and system security.
+
+5. **Control vs. responsibility**  
+   Presented increased VPS control as a trade-off that can also introduce additional operational responsibilities.
+
+These decisions are documented with representative before/after examples in [`editorial-notes.md`](editorial-notes.md).
+
+### What I actually did
+
+My role in this case study was not limited to prompting an LLM. I:
+
+- defined the target audience and search intent
+- created and iterated the prompts
+- identified technically sensitive claims
+- designed the review criteria
+- checked claims against technical references
+- evaluated AI-generated wording
+- made the final editorial decisions
+- structured the final publication-style output
+
+The workflow was designed around a simple principle:
+
+**AI generates possibilities; editorial judgment decides what is publishable.**
+
 My contribution
 
 I defined the content brief, selected the target audience, designed the prompt progression, identified claims that required verification, reviewed the generated material, and made the final editorial decisions.
